@@ -86,11 +86,6 @@ python air_canvas.py
 * Mode display → Current action (Draw / Select / Stop)
 * Tool display → Brush or Eraser
 
----
-
-## 📸 Demo
-
-
 
 ---
 
