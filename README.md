@@ -1,22 +1,22 @@
-# 🎨 AI Air Canvas
+#  AI Air Canvas
 
 A gesture-controlled virtual drawing application built using **OpenCV** and **MediaPipe**, allowing users to draw in the air using hand movements.
 
 ---
 
-## 🚀 Features
+##  Features
 
-* ✋ Hand gesture recognition using MediaPipe
-* 🎨 Draw in air using index finger
-* 🖌️ Multiple color selection (Blue, Green, Red)
-* 🧽 Eraser tool
-* 🛑 Stop mode to prevent unwanted drawing
-* 📺 Real-time webcam interaction
-* 🧠 Smart gesture detection (Draw / Select / Stop)
+*  Hand gesture recognition using MediaPipe
+*  Draw in air using index finger
+*  Multiple color selection (Blue, Green, Red)
+*  Eraser tool
+*  Stop mode to prevent unwanted drawing
+*  Real-time webcam interaction
+*  Smart gesture detection (Draw / Select / Stop)
 
 ---
 
-## 🧠 How It Works
+##  How It Works
 
 The application tracks hand landmarks using MediaPipe and interprets gestures:
 
@@ -28,16 +28,16 @@ The application tracks hand landmarks using MediaPipe and interprets gestures:
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
-* Python 🐍
-* OpenCV 🎥
-* MediaPipe 🤖
-* NumPy 🔢
+* Python 
+* OpenCV 
+* MediaPipe 
+* NumPy 
 
 ---
 
-## 📦 Installation
+##  Installation
 
 ### 1. Clone the repository
 
@@ -61,7 +61,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Run the Project
+##  Run the Project
 
 ```bash
 python air_canvas.py
@@ -69,17 +69,17 @@ python air_canvas.py
 
 ---
 
-## 🎮 Controls
+##  Controls
 
-* ☝️ **Index Finger** → Draw
-* ✌️ **Index + Middle Finger** → Select Color
-* ✊ **Closed Hand** → Stop
-* ⌨️ Press **C** → Clear canvas
-* ⌨️ Press **Q** → Quit
+*  **Index Finger** → Draw
+*  **Index + Middle Finger** → Select Color
+*  **Closed Hand** → Stop
+*  Press **C** → Clear canvas
+*  Press **Q** → Quit
 
 ---
 
-## 🎨 UI Elements
+##  UI Elements
 
 * Top bar → Color selection
 * White border → Selected color
@@ -89,17 +89,17 @@ python air_canvas.py
 
 ---
 
-## 🔥 Future Improvements
+##  Future Improvements
 
-* 💾 Save drawing as image
-* ↩️ Undo feature
-* ✌️ Pinch gesture drawing
-* 🎨 More colors & brush sizes
-* 🖥️ Better UI with icons
+*  Save drawing as image
+*  Undo feature
+*  Pinch gesture drawing
+*  More colors & brush sizes
+*  Better UI with icons
 
 ---
 
-## 🙌 Acknowledgements
+##  Acknowledgements
 
 * MediaPipe by Google
 * OpenCV community
